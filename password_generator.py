@@ -1,4 +1,4 @@
-import random, os, sys
+import secrets, os, sys
 
 user_command = ""
 choose_key = "e"
@@ -58,7 +58,7 @@ def create_password():
         pool += "%^&*()_+-="
     for _ in range(quantity_of_passwords):
         for _ in range(length):
-            password += random.choice(pool)
+            password += secrets.choice(pool)
         passwords.append(password)
         password = ""
 
