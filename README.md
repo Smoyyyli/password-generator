@@ -12,7 +12,7 @@ A simple and interactive console application written in Python for generating cu
 
 ## Requirements
 
-- Python 3.x (uses only built-in libraries: `random`, `os`, `sys`, `tty`/`termios`, `msvcrt`)
+- Python 3.x (uses only built-in libraries: `secrets`, `os`, `sys`, `tty`/`termios`, `msvcrt`)
 
 ## How to Run
 
