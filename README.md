@@ -36,7 +36,7 @@ Do you want special characters in your password:
 Do you want extended special characters in your password: 
 How many passwords do you want: 3
 
-1 password: K9#mP2\$vL8@x
+1 password: K9#mP2$vL8@x
 2 password: w4!Tz7%qN1^b
 3 password: R5&jH3*cX6+p
 
