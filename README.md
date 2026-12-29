@@ -20,9 +20,9 @@ A simple and interactive console application written in Python for generating cu
 2. Open your terminal in the project folder.
 3. Run the script:
    ```bash
-   python3 password_generator.py
+   python3 main.py
    ```
-   *(Replace `password_generator.py` with your actual filename if different).*
+   *(Replace `main.py` with your actual filename if different).*
 
 ## Example Output
 
